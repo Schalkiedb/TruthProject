@@ -574,7 +574,7 @@ These women were Jesus' closest followers. They had watched the crucifixion. The
 - **"Till heaven and earth pass away"** — Has heaven and earth passed away? No. Therefore the law remains.
 - **"One jot or tittle"** — The smallest stroke of a Hebrew letter. Jesus said not even the tiniest fragment of the law would pass away.
 
-**If Jesus abolished the Sabbath, He contradicted Himself 40 days before the cross** (Matthew 24:20) when He told His disciples to pray their flight in 70 CE wouldn't be on the Sabbath.
+**If Jesus abolished the Sabbath, He contradicted Himself days before the cross** (Matthew 24:20) when He told His disciples to pray their flight in 70 CE wouldn't be on the Sabbath.
 
 ---
 
@@ -3655,7 +3655,7 @@ If Jesus had abolished the Sabbath at the cross, or if the Sabbath was "only for
 - Sabbath travel restrictions wouldn't apply to them
 - The prayer would be meaningless — you don't pray about restrictions you don't have
 
-Jesus prayed it anyway. The only coherent interpretation: He expected His followers to be keeping the Sabbath in 70 CE, decades after His resurrection.
+Jesus told them to pray it anyway. The only coherent interpretation: He expected His followers to be keeping the Sabbath in 70 CE, decades after His resurrection.
 
 ---
 
@@ -3674,6 +3674,64 @@ The cross was approximately 31 CE. The fall of Jerusalem was 70 CE. Jesus spoke 
 - The church age would begin
 
 With all of this knowledge, He still said pray your flight isn't **on the Sabbath** in 70 CE. He included the Sabbath's ongoing relevance into His final prophetic instructions. This is one of the strongest proofs that Jesus never abolished the Sabbath — He expected it to be kept by His followers four decades after His death.
+
+---
+
+**5. The Prophecy Has a Double Application — Jerusalem *and* the End of the World**:
+
+The "Judea only" reading ignores the question Jesus was answering:
+
+> **Matthew 24:3** (KJV) — "Tell us, when shall these things be? and what shall be the sign of thy coming, and **of the end of the world**?"
+
+The disciples asked about two events, and Jesus answered both in one discourse. The text itself shows that the flight passage reaches beyond 70 CE:
+
+**(a) The very next verse describes the final tribulation.** The prayer about the Sabbath (v. 20) is immediately explained with "For":
+
+> **Matthew 24:20-22** (KJV) — "But pray ye that your flight be not in the winter, neither on the sabbath day: **For then shall be great tribulation, such as was not since the beginning of the world to this time, no, nor ever shall be.** And except those days should be shortened, there should no flesh be saved: but for the elect's sake those days shall be shortened."
+
+**(b) That tribulation leads straight into the Second Coming.**
+
+> **Matthew 24:29-30** (KJV) — "**Immediately after the tribulation of those days** shall the sun be darkened ... and they shall see **the Son of man coming in the clouds of heaven** with power and great glory."
+
+**(c) Jesus ties the passage to Daniel's prophecy of "the time of the end."** The flight is triggered by "the abomination of desolation, spoken of by Daniel the prophet" (Matthew 24:15-16). Daniel places that abomination (Daniel 12:11) in a chapter sealed "even to the time of the end" (Daniel 12:4, 9), and describes the same unequalled trouble Jesus quotes:
+
+> **Daniel 12:1** (KJV) — "And there shall be **a time of trouble, such as never was** since there was a nation even to that same time: and at that time thy people shall be delivered, every one that shall be found written in the book."
+
+Jesus' "such as was not since the beginning of the world ... nor ever shall be" echoes Daniel's "such as never was." Daniel's time of trouble ends with God's people delivered at the end, and Jesus' tribulation ends with His coming in the clouds. The flight Jesus describes sits inside a prophecy that runs to the end of the world.
+
+The Sabbath is named in the same breath. If the warning reaches to the end of the world, the Sabbath in it cannot be a Judean custom that expired in 70 CE. Jesus expected His people to be keeping it then.
+
+**"But Luke's account is plainly about 70 CE — and it doesn't mention the Sabbath."**
+
+It is true that Luke records the sign in terms of the Roman siege, and his version of the flight has no Sabbath clause (nor does Mark's, which mentions only winter — Mark 13:18):
+
+> **Luke 21:20-21** (KJV) — "And when ye shall see **Jerusalem compassed with armies**, then know that the desolation thereof is nigh. Then let them which are in Judaea flee to the mountains."
+
+This does not weaken the argument, for three reasons:
+
+1. **Luke's account also runs to the end of the world.** He does not stop at 70 CE. Jerusalem is "trodden down of the Gentiles, **until the times of the Gentiles be fulfilled**" (Luke 21:24), followed by signs in the sun, moon and stars and "then shall they see the Son of man coming in a cloud with power and great glory" (Luke 21:25-27). Luke confirms the double scope; he simply describes the first fulfilment in its historical form.
+
+2. **Matthew and Mark both tie the flight to Daniel and to the final, unequalled tribulation.** Mark, like Matthew, has "the abomination of desolation, spoken of by Daniel the prophet" (Mark 13:14) and "affliction, such as was not from the beginning of the creation ... neither shall be" (Mark 13:19). The end-time reading does not depend on Matthew alone.
+
+3. **An omission is not a contradiction.** The Gospel writers each record parts of what Jesus said (John 21:25), and Luke tells us he wrote an ordered account for Theophilus (Luke 1:3). Matthew records that Jesus named the Sabbath; Luke and Mark not repeating it no more cancels it than Luke's omission of the Daniel reference cancels Matthew's and Mark's. Every word of Jesus that Scripture records stands. And it is Matthew's account — the one that names the Sabbath — that most explicitly ties the flight to "great tribulation, such as was not since the beginning of the world ... nor ever shall be" and to the coming of the Son of man "immediately after" it.
+
+---
+
+**6. Jerusalem's Survival Was Conditioned on the Sabbath (Jeremiah 17)**:
+
+God made the permanence of Jerusalem conditional on Sabbath faithfulness — specifically, on refusing to carry on trade through its gates on the Sabbath:
+
+> **Jeremiah 17:24-25** (KJV) — "And it shall come to pass, if ye diligently hearken unto me, saith the Lord, to bring in no burden through the gates of this city on the sabbath day, but hallow the sabbath day, to do no work therein; Then shall there enter into the gates of this city kings and princes ... and **this city shall remain for ever**."
+
+> **Jeremiah 17:27** (KJV) — "But if ye will not hearken unto me to hallow the sabbath day, and not to bear a burden, even entering in at the gates of Jerusalem on the sabbath day; then **will I kindle a fire in the gates thereof, and it shall devour the palaces of Jerusalem, and it shall not be quenched**."
+
+**First fulfillment — Babylon, 586 BC.** Jerusalem was burned (Jeremiah 52:13; 2 Chronicles 36:19), and after the exile Nehemiah names Sabbath-breaking as the cause:
+
+> **Nehemiah 13:17-18** (KJV) — "What evil thing is this that ye do, and profane the sabbath day? Did not your fathers thus, and did not our God bring all this evil upon us, and upon this city? yet ye bring more wrath upon Israel by profaning the sabbath."
+
+**Second destruction — Rome, 70 CE.** The city was burned again. Here we must be careful with the evidence: Jesus names the immediate cause as the nation's rejection of Him — "because thou knewest not the time of thy visitation" (Luke 19:44; compare Matthew 23:37-38) — not Sabbath trading. Yet the principle of Jeremiah 17 still governs: the promise "this city shall remain for ever" was conditional on hearkening to God, and the nation that rejected Him who is "Lord also of the sabbath" (Mark 2:28) lost the city a second time.
+
+The pattern is consistent: the city's permanence hung on covenant faithfulness, with the Sabbath as the named test (Jeremiah 17); it was burned once for Sabbath profanation (Nehemiah 13:18); and it was burned again after rejecting the Lord of the Sabbath (Mark 2:28). In that setting, Jesus' warning to pray that the flight not fall on the Sabbath is not a passing remark about city gates — it sits within a long history in which the Sabbath and the fate of Jerusalem were bound together.
 
 ---
 
